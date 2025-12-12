@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generator de Palete </title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <div id="container">
+        <h1>🎨 Generator de Palete de Culori</h1>
+        <p>Demonstrație a Programării Orientate pe Obiecte (OOP) și a Paradigmei Funcționale (FP) în JavaScript.</p>
+        
+        <hr>
+
+        <h2>Acțiuni</h2>
+        <div id="input-group">
+            <input type="text" id="colorInput" value="#1A73E8" placeholder="Introduceți un cod HEX (ex: #1A73E8)">
+            <button onclick="generateAndDisplayPalette()">Generează Paletă Analogică</button>
+            <button onclick="sortPalette()">Sortează Paleta (OOP)</button>
+        </div>
+
+        <hr>
+
+        <h2>Paleta Generată</h2>
+        <div id="palette-display">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
